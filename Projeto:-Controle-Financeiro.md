@@ -45,7 +45,11 @@ A coluna dicionario terá as informações necessárias para validação da inse
 
 A ultima coluna será um flag [sim,nao] para indicar se deverá ser feito validação com base no dicionario.
 
+**Tabela final**
 
+Após carregamento dos dados no schema psa será necessário carregar os dados no schema dmt onde será usado para leitura de dados via dashboard.
+
+A tabela final terá o nome de tab_controleFinanceiro.
 
 
 
